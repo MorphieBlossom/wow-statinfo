@@ -1,0 +1,19 @@
+## Interface: 120005, 120007
+## Version: 1.0.0
+## X-Date: 2026-05-15
+
+## Title: StatInfo
+## Author: MorphieBlossom (Morphenia AD-EU)
+## Notes: Shows your primary and secondary stats on screen, with live combat deltas highlighted in red/green.
+## Category: User Interface
+## SavedVariables: StatInfoData
+
+## X-Flavor: retail
+## X-Expansion: TWW
+## X-Github: https://github.com/MorphieBlossom/wow-statinfo
+
+Libraries\Load_Libraries.xml
+Init.lua
+Modules\Settings.lua
+Modules\Changelog.lua
+Modules\StatInfo.lua
